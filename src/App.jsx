@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import "./styles.css";
 
@@ -5,53 +6,49 @@ function App() {
   const [lightMode, setLightMode] = useState(false);
 
   const skills = [
+    "Python",
+    "React.js",
+    "Node.js",
+    "MySQL",
+    "Machine Learning",
+    "Bug Reporting",
     "HTML",
     "CSS",
-    "JavaScript",
-    "React.js",
-    "Python",
-    "SQL",
-    "Git & GitHub",
     "Tailwind CSS",
-    "Responsive Design",
-    "Software Testing",
-    "Test Cases",
-    "Bug Reporting",
-    "Data Analysis",
+    "JavaScript",
+    "Pandas",
+    "NumPy",
+    "Microsoft Excel",
+    "Artificial Intelligence",
   ];
 
   const projects = [
     {
       number: "01",
       title: "React Image Search",
+      image: "/projects/react-image.avif",
+      technologies: ["React.js", "JavaScript", "CSS", "Unsplash API"],
       description:
         "A responsive image search application built with React and the Unsplash API, featuring search functionality, loading states, and error handling.",
-      technologies: ["React.js", "JavaScript", "CSS", "Unsplash API"],
       link: "https://inspiring-swan-3b0f59.netlify.app/",
     },
     {
       number: "02",
       title: "E-Commerce Website",
+      image: "/projects/e-commerce.avif",
+      technologies: ["HTML", "CSS", "JavaScript"],
       description:
         "A responsive e-commerce interface designed to present products clearly and provide a simple, user-friendly browsing experience.",
-      technologies: ["HTML", "CSS", "JavaScript"],
-      link: "https://github.com/monika2174/shopeasy-ecommerce",
+      link: "https://github.com/monika2174",
     },
     {
       number: "03",
-      title: "Travel Booking Platform",
-      description:
-        "A travel booking project focused on organizing travel information and creating a simple, user-friendly booking experience.",
-      technologies: ["React.js", "Python", "FastAPI", "MySQL"],
-      link: "",
-    },
-    {
-      number: "04",
       title: "Campus Ride",
-      description:
-        "A campus transportation platform designed to make student travel easier by connecting passengers and drivers through a web-based system.",
+      image: "/projects/campus-ride.avif",
       technologies: ["React.js", "Node.js", "WebSockets"],
-      link: "https://github.com/monika2174/Campus-Ride-1",
+      description:
+        "A campus transportation platform designed to connect passengers and drivers through a web-based system.",
+      link: "https://github.com/monika2174",
     },
   ];
 
@@ -60,14 +57,14 @@ function App() {
       number: "01",
       company: "Bist Technologies",
       description:
-        "Internship experience that provided practical exposure to professional development and real-world technology practices.",
-      file: "/certificates/Bist_Technologies.pdf",
+        "Practical exposure to professional development and real-world technology practices.",
+      file: "/certificates/Y22AIT414.pdf",
     },
     {
       number: "02",
       company: "SkillDzire",
       description:
-        "Internship experience focused on developing practical technical skills and gaining exposure to industry-oriented work.",
+        "An opportunity to develop technical skills and gain exposure to industry-oriented work.",
       file: "/certificates/Borra_Monika_certificate.pdf",
     },
   ];
@@ -77,14 +74,13 @@ function App() {
       number: "01",
       title: "Augmented Reality & Virtual Reality Workshop",
       organization: "Bapatla Engineering College",
-      file: "/certificates/Y22AIT414.pdf",
+      file: "/certificates/WORKSHOP.jpeg",
     },
     {
       number: "02",
       title: "Artificial Intelligence Fundamentals",
       organization: "Artificial Intelligence Fundamentals",
-      file:
-        "/certificates/ArtificialIntelligenceFundamentals_Badge20241024-7-lejuim.pdf",
+      file: "/certificates/ArtificialIntelligenceFundamentals_Badge20241024-7-lejuim.pdf",
     },
   ];
 
@@ -92,7 +88,7 @@ function App() {
     <div className={`portfolio ${lightMode ? "light-mode" : ""}`}>
       {/* NAVBAR */}
       <header className="navbar">
-        <a href="#home" className="logo" aria-label="Monika Borra home">
+        <a href="#home" className="logo" aria-label="Home">
           M<span>.</span>
         </a>
 
@@ -107,11 +103,8 @@ function App() {
 
         <button
           className="theme-toggle"
-          onClick={() => setLightMode(!lightMode)}
           type="button"
-          aria-label={
-            lightMode ? "Switch to dark mode" : "Switch to light mode"
-          }
+          onClick={() => setLightMode((previous) => !previous)}
         >
           {lightMode ? "☾ Dark Mode" : "☀ Light Mode"}
         </button>
@@ -130,7 +123,7 @@ function App() {
               Hi, I'm <span className="gradient-text">Monika Borra</span>
             </h1>
 
-            <h2>Web Developer & Technology Enthusiast</h2>
+            <h2>Web Developer &amp; Technology Enthusiast</h2>
 
             <p className="hero-description">
               I build responsive web applications and enjoy turning ideas
@@ -141,7 +134,7 @@ function App() {
 
             <div className="hero-buttons">
               <a className="button button-primary" href="#projects">
-                View My Projects <span>↗</span>
+                View My Projects ↗
               </a>
 
               <a className="button button-secondary" href="#contact">
@@ -166,23 +159,22 @@ function App() {
                 GitHub ↗
               </a>
 
-              <a href="#contact">LinkedIn ↗</a>
+              <a
+                href="https://www.linkedin.com/in/monikaborra/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn ↗
+              </a>
             </div>
           </div>
 
-          {/* PROFILE CARD */}
+          {/* SIMPLE PROFILE CARD */}
           <div className="hero-visual">
-            <div className="photo-glow"></div>
-
-            <div className="profile-card">
-              <div className="card-top">
-                <span className="card-label">MY PROFILE</span>
-                <span className="card-status">● Available</span>
-              </div>
-
+            <div className="profile-card simple-profile-card">
               <div className="profile-photo-wrapper">
                 <img
-                  src="/monika photo imp.jpeg"
+                  src="/monika%20photo%20imp.jpeg"
                   alt="Monika Borra"
                   className="profile-image"
                 />
@@ -194,34 +186,15 @@ function App() {
                 Bapatla Engineering College
               </p>
 
-              <div className="profile-divider"></div>
-
-              <div className="profile-info">
-                <div>
-                  <span className="info-icon">⌘</span>
-
-                  <div>
-                    <small>CGPA</small>
-                    <p>7.28/10</p>
-                  </div>
+              <div className="simple-profile-stats">
+                <div className="simple-stat">
+                  <strong>7.28</strong>
+                  <span>CGPA</span>
                 </div>
 
-                <div>
-                  <span className="info-icon">✦</span>
-
-                  <div>
-                    <small>PROJECTS</small>
-                    <p>4</p>
-                  </div>
-                </div>
-
-                <div>
-                  <span className="info-icon">↗</span>
-
-                  <div>
-                    <small>FOCUS</small>
-                    <p>Web Development</p>
-                  </div>
+                <div className="simple-stat">
+                  <strong>3+</strong>
+                  <span>Projects</span>
                 </div>
               </div>
             </div>
@@ -231,12 +204,12 @@ function App() {
         {/* STATS */}
         <section className="stats-strip">
           <div>
-            <strong>04</strong>
+            <strong>3+</strong>
             <span>Projects</span>
           </div>
 
           <div>
-            <strong>13</strong>
+            <strong>{skills.length}</strong>
             <span>Technical Skills</span>
           </div>
 
@@ -270,11 +243,11 @@ function App() {
               <h3>Curious Mind. Creative Builder.</h3>
 
               <p>
-                I'm Monika Borra, a technology enthusiast with an interest in
-                web development and software engineering. I enjoy building
+                I'm Monika Borra, a technology enthusiast interested in web
+                development and software engineering. I enjoy building
                 projects, exploring new technologies, and strengthening my
-                coding skills through hands-on practice. I am looking forward
-                to contributing to meaningful projects while growing as a
+                coding skills through hands-on practice. I look forward to
+                contributing to meaningful projects while growing as a
                 developer.
               </p>
             </div>
@@ -282,12 +255,12 @@ function App() {
         </section>
 
         {/* SKILLS */}
-        <section className="section" id="skills">
+        <section className="section skills-section" id="skills">
           <div className="section-heading">
             <p className="eyebrow">WHAT I WORK WITH</p>
 
             <h2>
-              Skills & <span className="gradient-text">Technologies</span>
+              Skills &amp; <span className="gradient-text">Technologies</span>
             </h2>
 
             <p>
@@ -297,22 +270,16 @@ function App() {
           </div>
 
           <div className="skills-grid">
-            {skills.map((skill, index) => (
+            {skills.map((skill) => (
               <div className="skill-card" key={skill}>
-                <span className="skill-number">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-
-                <span>{skill}</span>
-
-                <span className="skill-arrow">↗</span>
+                {skill}
               </div>
             ))}
           </div>
         </section>
 
-        {/* PROJECTS */}
-        <section className="section" id="projects">
+        {/* THREE FEATURED PROJECTS */}
+        <section className="section projects-section" id="projects">
           <div className="section-heading">
             <p className="eyebrow">SELECTED WORK</p>
 
@@ -321,43 +288,48 @@ function App() {
             </h2>
 
             <p>
-              A selection of projects that demonstrate my development skills
-              and practical learning.
+              A selection of projects that demonstrate my development
+              skills and practical learning.
             </p>
           </div>
 
           <div className="projects-grid">
             {projects.map((project) => (
               <article className="project-card" key={project.number}>
-                <div className="project-top">
-                  <span className="project-number">{project.number}</span>
-                  <span className="project-icon">↗</span>
+                <div className="project-image-wrapper">
+                  <img
+                    src={project.image}
+                    alt={`${project.title} preview`}
+                    className="project-image"
+                    loading="lazy"
+                    onError={(event) => {
+                      event.currentTarget.style.display = "none";
+                    }}
+                  />
+
+                  
                 </div>
 
-                <h3>{project.title}</h3>
+                <div className="project-card-content">
+                  <h3>{project.title}</h3>
 
-                <p>{project.description}</p>
+                  <p>{project.description}</p>
 
-                <div className="technology-list">
-                  {project.technologies.map((technology) => (
-                    <span key={technology}>{technology}</span>
-                  ))}
-                </div>
+                  <div className="project-technologies">
+                    {project.technologies.map((technology) => (
+                      <span key={technology}>{technology}</span>
+                    ))}
+                  </div>
 
-                {project.link ? (
                   <a
                     href={project.link}
-                    className="project-link"
+                    className="project-button"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    View Project <span>↗</span>
+                    View Project ↗
                   </a>
-                ) : (
-                  <span className="project-link project-coming-soon">
-                    Project Details
-                  </span>
-                )}
+                </div>
               </article>
             ))}
           </div>
@@ -373,17 +345,14 @@ function App() {
             </h2>
 
             <p>
-              Internship experiences that helped me develop practical skills
-              and gain exposure to professional work environments.
+              Internship experiences that helped me develop practical
+              skills and gain exposure to professional work environments.
             </p>
           </div>
 
           <div className="internships-grid">
             {internships.map((internship) => (
-              <article
-                className="internship-card"
-                key={internship.company}
-              >
+              <article className="internship-card" key={internship.company}>
                 <div className="internship-number">
                   {internship.number}
                 </div>
@@ -424,10 +393,7 @@ function App() {
 
           <div className="internships-grid">
             {certificates.map((certificate) => (
-              <article
-                className="internship-card"
-                key={certificate.file}
-              >
+              <article className="internship-card" key={certificate.file}>
                 <div className="internship-number">
                   {certificate.number}
                 </div>
@@ -459,8 +425,8 @@ function App() {
             </h2>
 
             <p>
-              I'm open to opportunities where I can learn, collaborate, and
-              contribute to real-world projects. Feel free to get in touch.
+              I'm open to opportunities where I can learn, collaborate,
+              and contribute to real-world projects. Feel free to get in touch.
             </p>
 
             <div className="contact-buttons">
@@ -472,10 +438,12 @@ function App() {
               </a>
 
               <a
-                href="mailto:monikaborra2174@gmail.com?subject=Portfolio%20Opportunity"
+                href="https://www.linkedin.com/in/monikaborra/"
                 className="button button-secondary"
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                Get In Touch ↗
+                LinkedIn ↗
               </a>
             </div>
           </div>
