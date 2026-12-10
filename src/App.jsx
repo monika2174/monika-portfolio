@@ -20,6 +20,7 @@ function App() {
     "NumPy",
     "Microsoft Excel",
     "Artificial Intelligence",
+    "Django",
   ];
 
   const projects = [
