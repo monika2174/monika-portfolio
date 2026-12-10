@@ -143,8 +143,8 @@ function App() {
 
               <a
                 className="button button-secondary"
-                href="/monika_resume.pdf"
-                download="Monika_Borra_Resume.pdf"
+                href="https://drive.google.com/file/d/1-X5sYp803-vl7l-dEX2b9yIEbiYrzPQy/view?usp=drive_link"
+                download="Monika_Resume.pdf"
               >
                 Download Resume ↓
               </a>
