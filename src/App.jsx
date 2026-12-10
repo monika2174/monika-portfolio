@@ -141,10 +141,12 @@ function App() {
                 Contact Me
               </a>
 
+              {/* UPDATED RESUME LINK */}
               <a
                 className="button button-secondary"
-                href="https://drive.google.com/file/d/1-X5sYp803-vl7l-dEX2b9yIEbiYrzPQy/view?usp=drive_link"
-                download="Monika_Resume.pdf"
+                href="https://drive.google.com/uc?export=download&id=1-X5sYp803-vl7l-dEX2b9yIEbiYrzPQy"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Download Resume ↓
               </a>
@@ -306,8 +308,6 @@ function App() {
                       event.currentTarget.style.display = "none";
                     }}
                   />
-
-                  
                 </div>
 
                 <div className="project-card-content">
